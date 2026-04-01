@@ -6,7 +6,16 @@
     <link rel="stylesheet" href="styles.css">
     <title>Hazy | Portifólio</title>
 </head>
+
 <body>
+<!--Estou colocando isso aqui como um teste de particulas para o fundo do site-->
+    <div class="fundo-espaco">
+        <div class="particula p1"></div>
+        <div class="particula p2"></div>
+        <div class="particula p3"></div>
+    </div>
+<!--Estou colocando isso aqui como um teste de particulas para o fundo do site-->
+
     <nav class="navegacao">
         <ul class="menu">
             <li>
@@ -45,34 +54,44 @@
             
             <div class="projetos-card">
                 <img src="./img/japao.jpg" alt="Projeto 1" class="projetos-imagem">
-                <h3 class="info-projetos">Tokyo Drift</h3>
-                <p class="paragrafo-projetos">Um site dedicado a cultura do Drifit no japão</p>
+                <div class="caixa-textos-projetos">
+                    <h3 class="info-projetos">Tokyo Drift</h3>
+                    <p class="paragrafo-projetos">Um site dedicado a cultura do Drifit no japão</p>
+                </div>
             </div>
 
             <div class="projetos-card">
                 <img src="./img/espaco.jpg" alt="Projeto 2" class="projetos-imagem">
-                <h3 class="info-projetos">Espaço</h3>
-                <p class="paragrafo-projetos">Um site dedicado a exploração espacial e os feiotos de Elon Musk</p>
+                <div class="caixa-textos-projetos">
+                    <h3 class="info-projetos">Espaço</h3>
+                    <p class="paragrafo-projetos">Um site dedicado a exploração espacial e os feiotos de Elon Musk</p>
+                </div>
             </div>
 
             <div class="projetos-card">
                 <img src="./img/moderno.jpg" alt="Projeto 3" class="projetos-imagem">
-                <h3 class="info-projetos">Modernidade</h3>
-                <p class="paragrafo-projetos">Um site dedicado a modernidade nos dias atuais</p>
+                <div class="caixa-textos-projetos">
+                    <h3 class="info-projetos">Modernidade</h3>
+                    <p class="paragrafo-projetos">Um site dedicado a modernidade nos dias atuais</p>
+                </div>
             </div>
 
         </div>
     </section>
 
     <section id="contatos" class="contatos">
-        <h2 class="contatos-titulo">Contato</h2>
+        <h2 class="contatos-titulo">Entre em Contato</h2>
+
         <form class="formulario-contato" id="formulario">
-            <div class="nome-form">
+            <div class="grupo-form">
                 <input placeholder="Nome" class="campo-form">
             </div>
+
             <div class="grupo-form">
-                <textarea placeholder="Digite sua mensagem"></textarea>
+                <textarea class="campo-form" placeholder="Digite sua mensagem"></textarea>
             </div>
+
+            <button type="submit" class="botao-form">Enviar WhatsApp</button>
         </form>
     </section>
 
